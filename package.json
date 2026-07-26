@@ -2,10 +2,13 @@
   "name": "neon-bastion",
   "version": "1.0.0",
   "private": true,
+  "type": "module",
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
+    "dev:vinext": "vinext dev",
+    "build": "vinext build && node scripts/prepare-sites.mjs",
+    "build:next": "next build",
+    "start": "vinext start",
     "test": "node --test tests/*.test.mjs",
     "check": "npm run test && npm run build"
   },
@@ -13,5 +16,11 @@
     "next": "latest",
     "react": "latest",
     "react-dom": "latest"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.0.4",
+    "@vitejs/plugin-rsc": "^0.5.30",
+    "react-server-dom-webpack": "^19.2.8",
+    "vinext": "^1.0.0-beta.4"
   }
 }
