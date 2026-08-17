@@ -250,8 +250,8 @@ test("wave start, pause, event draining, speed, and reset are coherent", () => {
   const resetSnapshot = engine.reset();
   assert.equal(resetSnapshot.status, "planning");
   assert.equal(resetSnapshot.wave, 0);
-  assert.equal(resetSnapshot.gold, 500);
-  assert.equal(resetSnapshot.lives, 20);
+  assert.equal(resetSnapshot.gold, 420);
+  assert.equal(resetSnapshot.lives, 15);
   assert.equal(resetSnapshot.paused, false);
   assert.equal(resetSnapshot.speed, 1);
   assert.equal(resetSnapshot.score, 0);
