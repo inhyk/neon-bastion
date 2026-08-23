@@ -14,7 +14,10 @@ export const viewport = {
 export default function RootLayout({ children }) {
   return (
     <html lang="ko">
-      <body>{children}</body>
+      <body>
+        {children}
+        <script defer src="/_vercel/insights/script.js" />
+      </body>
     </html>
   );
 }
